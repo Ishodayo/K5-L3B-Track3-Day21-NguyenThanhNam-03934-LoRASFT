@@ -4,7 +4,7 @@ Tên nhóm: NguyenThanhNam (cá nhân) · Lớp: L3B · Repo: K5-L3B-Track3-Day2
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Nguyễn Thành Nam (trưởng nhóm) | 2A202603934 | Làm toàn bộ CP1–CP4 | [có / chưa] |
+| 1 | Nguyễn Thành Nam (trưởng nhóm) | 2A202603934 | Làm toàn bộ CP1–CP4 | có |
 
 # Cá nhân
 
