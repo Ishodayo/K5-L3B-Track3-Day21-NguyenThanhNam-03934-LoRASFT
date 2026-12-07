@@ -1,6 +1,6 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: NguyenThanhNam (cá nhân) · Lớp: L3B · Repo: K5-L3B-Track3-Day21-NguyenThanhNam-03934-LoRASFT
+Tên nhóm: NguyenThanhNam (cá nhân) · Lớp: L3B · Repo: K5-L3B-Track3-Day21-NguyenThanhNam-2A202603934-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|

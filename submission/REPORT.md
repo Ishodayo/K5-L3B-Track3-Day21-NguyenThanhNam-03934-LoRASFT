@@ -2,7 +2,7 @@
 
 Nhóm: Nguyễn Thành Nam (cá nhân) · Máy: Colab T4 (train + eval HF trên GPU; GGUF serve bằng llama.cpp trên CPU) · Adapter: live do tôi tự train
 Đường: LogiX · Model: Qwen/Qwen3-0.6B
-Repo: K5-L3B-Track3-Day21-NguyenThanhNam-03934-LoRASFT · Thành viên và đóng góp: xem `TEAM.md`
+Repo: K5-L3B-Track3-Day21-NguyenThanhNam-2A202603934-LoRASFT · Thành viên và đóng góp: xem `TEAM.md`
 Link adapter / GGUF: https://drive.google.com/drive/folders/1o50yMjqKh8-OpiXLVSWdkQnatw7dLoWw?usp=sharing (`adapters/n21-lora`, `n21-Q4_K_M.gguf`) · Công cụ AI đã dùng: Claude (Claude Code) để soạn notebook Colab, đọc lỗi và hỗ trợ viết báo cáo; mọi số liệu lấy từ `results/`
 
 ## 1 · Mask audit
