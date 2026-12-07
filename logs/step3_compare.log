@@ -1,0 +1,54 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<01:54,  2.71it/s]Loading weights:  10%|█         | 32/311 [00:00<00:03, 86.88it/s]Loading weights:  23%|██▎       | 70/311 [00:00<00:01, 168.85it/s]Loading weights:  37%|███▋      | 114/311 [00:00<00:00, 244.29it/s]Loading weights:  49%|████▉     | 153/311 [00:00<00:00, 282.44it/s]Loading weights:  60%|██████    | 188/311 [00:00<00:00, 282.51it/s]Loading weights:  71%|███████   | 221/311 [00:01<00:00, 292.72it/s]Loading weights:  82%|████████▏ | 254/311 [00:01<00:00, 284.20it/s]Loading weights:  92%|█████████▏| 285/311 [00:01<00:00, 280.33it/s]Loading weights: 100%|██████████| 311/311 [00:01<00:00, 228.54it/s]
+
+[1m== base · tool · zero ==[0m
+  [tool/zero] round 1: 36/180 episodes done · 149s
+  [tool/zero] round 2: 180/180 episodes done · 261s
+
+[1m== base · tool · few ==[0m
+  [tool/few] round 1: 3/180 episodes done · 263s
+  [tool/few] round 2: 173/180 episodes done · 512s
+  [tool/few] round 3: 176/180 episodes done · 524s
+  [tool/few] round 4: 180/180 episodes done · 530s
+
+[1m== base · sql · few ==[0m
+  [sql/few] round 1: 180/180 episodes done · 113s
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<02:53,  1.79it/s]Loading weights:  27%|██▋       | 83/311 [00:00<00:01, 166.52it/s]Loading weights:  55%|█████▍    | 170/311 [00:00<00:00, 323.23it/s]Loading weights:  76%|███████▌  | 235/311 [00:00<00:00, 312.84it/s]Loading weights:  92%|█████████▏| 286/311 [00:01<00:00, 296.07it/s]Loading weights: 100%|██████████| 311/311 [00:01<00:00, 247.99it/s]
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+
+[1m== adapted · tool · zero ==[0m
+  [tool/zero] round 1: 0/180 episodes done · 200s
+  [tool/zero] round 2: 84/180 episodes done · 416s
+  [tool/zero] round 3: 118/180 episodes done · 531s
+  [tool/zero] round 4: 142/180 episodes done · 636s
+  [tool/zero] round 5: 180/180 episodes done · 682s
+
+[1m== adapted · sql · few ==[0m
+  [sql/few] round 1: 180/180 episodes done · 200s
+
+| run | contract | mode | pass^1 | pass^k | format | prompt tok/call | tok/solved | label |
+|---|---|---|---|---|---|---|---|---|
+| base-tool-zero | tool | zero | 0.11 | 0.07 | 1.00 | 947 | 16631 | live |
+| base-tool-few | tool | few | 0.30 | 0.27 | 1.00 | 1920 | 13283 | live |
+| base-sql-few | sql | few | 0.28 | 0.17 | 0.68 | 471 | 1816 | live |
+| adapted-tool-zero | tool | zero | 0.98 | 0.95 | 1.00 | 1054 | 3436 | live |
+| adapted-sql-few | sql | few | 0.41 | 0.33 | 0.92 | 471 | 1241 | live |
+{
+ "trained_contract": "tool",
+ "best_base_prompt": "few",
+ "k": 3,
+ "pass_k": {
+  "base_best": 0.2667,
+  "adapted": 0.95
+ },
+ "tokens_per_solved": {
+  "base_best": 13283,
+  "adapted": 3436
+ },
+ "regression": {
+  "contract": "sql",
+  "base": 0.1667,
+  "adapted": 0.3333,
+  "delta": 0.1666
+ }
+}

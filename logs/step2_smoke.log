@@ -1,0 +1,32 @@
+
+[1m== train ('tool',) · r=16 α=32 lr=0.0002 epochs=1.0 → adapters/n21-lora-smoke ==[0m
+device: Tesla T4: compute 7.x < 8.0 → fp16 (bf16 would be emulated)
+dataset: {"read": 1058, "after_verdict_filter": 782, "after_dedupe": 727, "rows": 32, "tokens": 34252, "supervised_tokens": 977, "supervised_share": 0.0285}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<02:07,  2.43it/s]Loading weights:  12%|█▏        | 37/311 [00:00<00:02, 94.45it/s]Loading weights:  26%|██▌       | 81/311 [00:00<00:01, 186.06it/s]Loading weights:  42%|████▏     | 131/311 [00:00<00:00, 269.18it/s]Loading weights:  58%|█████▊    | 180/311 [00:00<00:00, 326.48it/s]Loading weights:  73%|███████▎  | 226/311 [00:00<00:00, 359.91it/s]Loading weights:  89%|████████▊ | 276/311 [00:01<00:00, 399.37it/s]Loading weights: 100%|██████████| 311/311 [00:01<00:00, 282.88it/s]
+/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+trainable params: 10,092,544 / 606,142,464 (1.67%)
+  0%|          | 0/4 [00:00<?, ?it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s][A
+Fetching 7 files:  43%|████▎     | 3/7 [00:00<00:00, 22.61it/s][A
+Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00,  8.04it/s][AFetching 7 files: 100%|██████████| 7/7 [00:00<00:00,  8.76it/s]
+
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s][A
+Fetching 21 files:   5%|▍         | 1/21 [00:00<00:02,  9.30it/s][A
+Fetching 21 files:  52%|█████▏    | 11/21 [00:00<00:00, 55.98it/s][A
+Fetching 21 files:  95%|█████████▌| 20/21 [00:00<00:00, 68.94it/s][AFetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 63.52it/s]
+
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s][A
+Fetching 8 files:  25%|██▌       | 2/8 [00:00<00:00, 19.51it/s][A
+Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 13.57it/s][AFetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 13.87it/s]
+ 25%|██▌       | 1/4 [00:13<00:41, 13.86s/it] 50%|█████     | 2/4 [00:18<00:16,  8.38s/it][W1207 09:17:52.774568458 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1549795328 bytes (free: 1404895232, total: 15637086208).
+[W1207 09:17:55.743990181 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1608515584 bytes (free: 1459421184, total: 15637086208).
+ 75%|███████▌  | 3/4 [00:24<00:07,  7.22s/it]100%|██████████| 4/4 [00:28<00:00,  6.20s/it]                                             {'train_runtime': '28.89', 'train_samples_per_second': '1.108', 'train_steps_per_second': '0.138', 'train_loss': '0.688', 'epoch': '1'}
+100%|██████████| 4/4 [00:28<00:00,  6.20s/it]100%|██████████| 4/4 [00:28<00:00,  7.22s/it]
+saved adapter → /content/lab21/adapters/n21-lora-smoke  (0.5 min)
+
+rows 32 · supervised 2.9% of tokens · 10,092,544 trainable params · 0.5 min
+Loss giảm chưa nói lên điều gì. Bước 3 mới trả lời: model có làm đúng task trên dev không?
