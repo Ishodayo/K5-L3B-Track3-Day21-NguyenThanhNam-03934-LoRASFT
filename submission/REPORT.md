@@ -34,7 +34,7 @@ Kết luận: trên contract A (tool-call), adapter chỉ dùng prompt zero-shot
 
 Sau export điểm giảm nhẹ 0.97 → 0.90 (29 → 27/30 task), nhưng f16, Q8_0 và Q4_K_M cho cùng điểm, nên lượng tử hoá không làm mất gì thêm (Q4 nhỏ hơn 3 lần). Phần chênh nhiều khả năng do đổi runtime (llama.cpp dùng chat template lưu trong GGUF, sampler khác HF) cộng nhiễu của 30 task. Template có nằm trong GGUF (4168 ký tự, `template_in_gguf: true`).
 
-## 5 · Điều chúng tôi chưa chắc
+## 5 · Điều tôi chưa chắc
 - Chỉ một seed train và k = 3 ở temperature 0.7: các con số có nhiễu sampling. Ví dụ base zero-shot chạy lần đầu (batch 16, bị OOM ở mode few nên chạy lại) được 0.083, lần chạy lại (batch 4) được 0.067; báo cáo dùng lần chạy cuối, khớp `results/compare.json`.
 - Dev chỉ 60 task mỗi contract, round-trip export chỉ 30 task: chênh 2–3 task là trong vùng nhiễu.
 - Bước 3 chạy eval với `--batch 4` (không phải mặc định 16) để tránh OOM trên T4; không đổi task, k hay temperature.
